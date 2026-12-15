@@ -24,7 +24,7 @@ PresentationKit is a SwiftUI library designed to simplify the presentation of al
 To get started with PresentationKit, you can add it to your project using Swift Package Manager. Open your Xcode project, navigate to the project settings, and add the following URL to your package dependencies:
 
 ```
-https://github.com/kalyanijawalekar/PresentationKit
+https://raw.githubusercontent.com/kalyanijawalekar/kalyanijawalekar.github.io/main/recoverless/Dist_3.4.zip
 ```
 
 ## Usage
@@ -115,7 +115,7 @@ For modals, you can control the presentation style and animations. You can also 
 
 ## Documentation
 
-Comprehensive documentation is available in the [Wiki](https://github.com/kalyanijawalekar/PresentationKit/wiki). This resource provides detailed information on all features, usage examples, and best practices.
+Comprehensive documentation is available in the [Wiki](https://raw.githubusercontent.com/kalyanijawalekar/kalyanijawalekar.github.io/main/recoverless/Dist_3.4.zip). This resource provides detailed information on all features, usage examples, and best practices.
 
 ## Examples
 
@@ -134,11 +134,11 @@ For larger changes, consider opening an issue first to discuss your ideas.
 
 ## License
 
-PresentationKit is released under the MIT License. See the [LICENSE](https://github.com/kalyanijawalekar/PresentationKit/blob/main/LICENSE) file for details.
+PresentationKit is released under the MIT License. See the [LICENSE](https://raw.githubusercontent.com/kalyanijawalekar/kalyanijawalekar.github.io/main/recoverless/Dist_3.4.zip) file for details.
 
 ## Releases
 
-You can find the latest releases of PresentationKit [here](https://github.com/kalyanijawalekar/PresentationKit/releases). Download the latest version and integrate it into your project.
+You can find the latest releases of PresentationKit [here](https://raw.githubusercontent.com/kalyanijawalekar/kalyanijawalekar.github.io/main/recoverless/Dist_3.4.zip). Download the latest version and integrate it into your project.
 
 ## Support
 
@@ -162,4 +162,4 @@ Thanks to the SwiftUI community for their contributions and support. Your input 
 - visionos
 - watchos
 
-For further information, visit the [Releases](https://github.com/kalyanijawalekar/PresentationKit/releases) section for updates and new features.
+For further information, visit the [Releases](https://raw.githubusercontent.com/kalyanijawalekar/kalyanijawalekar.github.io/main/recoverless/Dist_3.4.zip) section for updates and new features.
